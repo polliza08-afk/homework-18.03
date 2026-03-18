@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailSend", "EmailSend\EmailSend.csproj", "{C67BA438-9449-4B11-A899-34F884F6C106}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C67BA438-9449-4B11-A899-34F884F6C106}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C67BA438-9449-4B11-A899-34F884F6C106}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C67BA438-9449-4B11-A899-34F884F6C106}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C67BA438-9449-4B11-A899-34F884F6C106}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1B734F37-9585-4086-AB5F-5B7AB165E73A}
+	EndGlobalSection
+EndGlobal
